@@ -82,14 +82,13 @@ class StockExchangeTest {
 		assertEquals(expectedVal,exc.getLogTestSample());
 	}
 
-	
-	
+		
 	/**
 	 * !!!!! I M P O R T A N T !!!!!!
 	 * This test does not initially pass. It requires a solution to the observer part of the assignment for it to pass.
 	 * To turn it off while working on the first parts uncomment the @Disabled annotation below. 
 	 */
-	//@Disabled
+	@Disabled
 	@Test
 	void pushTest() {
 		
